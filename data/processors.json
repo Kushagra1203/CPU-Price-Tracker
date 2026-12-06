@@ -3922,7 +3922,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://www.pcstudio.in/product/amd-ryzen-7-9800x3d-4-7ghz-8-core-am5-processor/",
-  "price": 46900,
+  "price": 46550,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -3992,7 +3992,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://www.pcstudio.in/product/amd-ryzen-9-9900x-desktop-processor/",
-  "price": 38700,
+  "price": 38000,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -4006,7 +4006,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://www.pcstudio.in/product/amd-ryzen-7-9700x-desktop-processor/",
-  "price": 27400,
+  "price": 27000,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -4020,7 +4020,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://www.pcstudio.in/product/amd-ryzen-5-9600x-desktop-processor/",
-  "price": 19600,
+  "price": 19000,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -6582,7 +6582,7 @@
  {
   "name": "intel core i3 14100",
   "link": "https://computechstore.in/product/intel-core-i3-14100-4-7-ghz/",
-  "price": 13499,
+  "price": 13488,
   "vendor": "Computech Store",
   "standard_name": "intel core i3 14100",
   "brand": "Intel",
@@ -6946,7 +6946,7 @@
  {
   "name": "intel core ultra 5 225f",
   "link": "https://computechstore.in/product/intel-core-ultra-5-225f/",
-  "price": 12999,
+  "price": 12988,
   "vendor": "Computech Store",
   "standard_name": "intel core ultra 5 225f",
   "brand": "Intel",
@@ -9326,7 +9326,7 @@
  {
   "name": "intel core ultra 5 225f",
   "link": "https://mdcomputers.in/product/intel-ultra-5-225f-bx80768225f-desktop-processor",
-  "price": 13599,
+  "price": 13499,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 5 225f",
   "brand": "Intel",
@@ -9844,7 +9844,7 @@
  {
   "name": "intel core i7 14700kf",
   "link": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
-  "price": 39499,
+  "price": 39299,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700kf",
   "brand": "Intel",

@@ -632,7 +632,7 @@
  {
   "name": "intel core i5 12400",
   "link": "https://www.theitdepot.com/Processor/intel_core_i5-12400_2.50_ghz_processor",
-  "price": 19275,
+  "price": 16699,
   "vendor": "The IT Depot",
   "standard_name": "intel core i5 12400",
   "brand": "Intel",
@@ -842,7 +842,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://www.theitdepot.com/Processor?product_id=5896",
-  "price": 21065,
+  "price": 19299,
   "vendor": "The IT Depot",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -2466,7 +2466,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-7-9700x-desktop-8-cores-16-am5-processor-100-100001404wof",
-  "price": 27500,
+  "price": 29156,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -2522,7 +2522,7 @@
  {
   "name": "amd ryzen 5 8500g",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-5-8500g-6-cores-upto-5ghz-am5-processor",
-  "price": 15100,
+  "price": 14960,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 5 8500g",
   "brand": "AMD",
@@ -3908,7 +3908,7 @@
  {
   "name": "amd ryzen 9 9950x3d",
   "link": "https://www.pcstudio.in/product/amd-ryzen-9-9950x3d-desktop-gaming-and-content-creation-processor/",
-  "price": 71000,
+  "price": 69000,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 9 9950x3d",
   "brand": "AMD",
@@ -4636,7 +4636,7 @@
  {
   "name": "amd ryzen 5 7500f",
   "link": "https://www.theitdepot.com/Processor?product_id=8284",
-  "price": 15050,
+  "price": 14499,
   "vendor": "The IT Depot",
   "standard_name": "amd ryzen 5 7500f",
   "brand": "AMD",
@@ -4846,7 +4846,7 @@
  {
   "name": "amd ryzen 9 9950x3d2",
   "link": "https://www.pcstudio.in/product/amd-ryzen-9-9950x3d2-dual-edition-desktop-processor/",
-  "price": 97500,
+  "price": 96650,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 9 9950x3d2",
   "brand": "AMD",
@@ -5700,7 +5700,7 @@
  {
   "name": "amd ryzen 9 9950x3d",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-9-9950x-3d-16-cores-upto-5-7-ghz-am5-processor",
-  "price": 69000,
+  "price": 70720,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 9 9950x3d",
   "brand": "AMD",
@@ -5728,7 +5728,7 @@
  {
   "name": "amd ryzen 3 4100",
   "link": "https://computechstore.in/product/amd-ryzen-3-4100-oem-processor/",
-  "price": 5482,
+  "price": 5449,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 3 4100",
   "brand": "AMD",
@@ -5770,7 +5770,7 @@
  {
   "name": "amd ryzen 5 5500",
   "link": "https://computechstore.in/product/amd-ryzen-5-5500-5th-gen-processor/",
-  "price": 9898,
+  "price": 9875,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 5500",
   "brand": "AMD",
@@ -5896,7 +5896,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://computechstore.in/product/amd-ryzen-5-9600x-processor/",
-  "price": 18249,
+  "price": 18247,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -5938,7 +5938,7 @@
  {
   "name": "amd ryzen 7 5700x",
   "link": "https://computechstore.in/product/amd-ryzen-7-5700x-100-100000926wof-oem/",
-  "price": 15649,
+  "price": 15499,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 5700x",
   "brand": "AMD",
@@ -6008,7 +6008,7 @@
  {
   "name": "amd ryzen 7 7800x3d",
   "link": "https://computechstore.in/product/amd-ryzen-7-7800x3d-processor/",
-  "price": 37694,
+  "price": 37689,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 7800x3d",
   "brand": "AMD",
@@ -6064,7 +6064,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://computechstore.in/product/amd-ryzen-7-9800x3d-100-100001084wof/",
-  "price": 45347,
+  "price": 45344,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -6764,7 +6764,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://computechstore.in/product/intel-core-i7-14700f/",
-  "price": 31488,
+  "price": 31398,
   "vendor": "Computech Store",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -6848,7 +6848,7 @@
  {
   "name": "intel core i9 12900f",
   "link": "https://computechstore.in/product/intel-core-i9-12900f-desktop-processor/",
-  "price": 33648,
+  "price": 33638,
   "vendor": "Computech Store",
   "standard_name": "intel core i9 12900f",
   "brand": "Intel",
@@ -6876,7 +6876,7 @@
  {
   "name": "intel core i9 13900kf",
   "link": "https://computechstore.in/product/intel-core-i9-13900kf/",
-  "price": 39999,
+  "price": 39898,
   "vendor": "Computech Store",
   "standard_name": "intel core i9 13900kf",
   "brand": "Intel",
@@ -8542,7 +8542,7 @@
  {
   "name": "amd ryzen 9 9950x3d",
   "link": "https://sclgaming.in/product/amd-ryzen-9-9950x3d-desktop-gaming-and-content-creation-processor-100-100000719wof/",
-  "price": 70950,
+  "price": 68950,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 9 9950x3d",
   "brand": "AMD",
@@ -8556,7 +8556,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://sclgaming.in/product/amd-ryzen-7-9800x3d-8-core-am5-desktop-processor/",
-  "price": 46850,
+  "price": 46500,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -8668,7 +8668,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://sclgaming.in/product/amd-ryzen-9-9900x-desktop-processor-100-100000662wof/",
-  "price": 38650,
+  "price": 37950,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -8682,7 +8682,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://sclgaming.in/product/amd-ryzen-7-9700x-desktop-processor-100-100001404wof/",
-  "price": 27350,
+  "price": 26950,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -8696,7 +8696,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://sclgaming.in/product/amd-ryzen-5-9600x-desktop-processor-100-100001405wof/",
-  "price": 19550,
+  "price": 18950,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -9200,7 +9200,7 @@
  {
   "name": "amd ryzen 3 3200g",
   "link": "https://mdcomputers.in/product/amd-ryzen-3-3200g-yd3200c5fhbox-desktop-processor",
-  "price": 6680,
+  "price": 6599,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 3 3200g",
   "brand": "AMD",
@@ -9228,7 +9228,7 @@
  {
   "name": "amd ryzen 5 3400g",
   "link": "https://mdcomputers.in/product/amd-ryzen-5-3400g-yd3400c5fhbox-desktop-processor",
-  "price": 8850,
+  "price": 8849,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 5 3400g",
   "brand": "AMD",
@@ -9242,7 +9242,7 @@
  {
   "name": "intel core i3 10105f",
   "link": "https://mdcomputers.in/product/intel-i3-10105f-bx8070110105f-desktop-processor",
-  "price": 8999,
+  "price": 9140,
   "vendor": "MDComputers",
   "standard_name": "intel core i3 10105f",
   "brand": "Intel",
@@ -9298,7 +9298,7 @@
  {
   "name": "intel core i5 10400f",
   "link": "https://mdcomputers.in/product/intel-i5-10400f-bx8070110400f-desktop-processor",
-  "price": 13550,
+  "price": 13249,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 10400f",
   "brand": "Intel",
@@ -9326,7 +9326,7 @@
  {
   "name": "intel core ultra 5 225f",
   "link": "https://mdcomputers.in/product/intel-ultra-5-225f-bx80768225f-desktop-processor",
-  "price": 13499,
+  "price": 13399,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 5 225f",
   "brand": "Intel",
@@ -9802,7 +9802,7 @@
  {
   "name": "intel core i7 12700k",
   "link": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
-  "price": 36499,
+  "price": 36800,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 12700k",
   "brand": "Intel",
@@ -9844,7 +9844,7 @@
  {
   "name": "intel core i7 14700kf",
   "link": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
-  "price": 39299,
+  "price": 38999,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700kf",
   "brand": "Intel",

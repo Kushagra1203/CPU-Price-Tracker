@@ -1850,7 +1850,7 @@
  {
   "name": "amd ryzen 7 7700x",
   "link": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-7-7700x-processor?limit=100",
-  "price": 25990,
+  "price": 25889,
   "vendor": "Vedant Computers",
   "standard_name": "amd ryzen 7 7700x",
   "brand": "AMD",
@@ -1920,7 +1920,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-9-9900x-100-100000662wof?limit=100",
-  "price": 40190,
+  "price": 38489,
   "vendor": "Vedant Computers",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -1934,7 +1934,7 @@
  {
   "name": "amd ryzen 9 9950x3d",
   "link": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-9-9950x3d-100-100000719wof?limit=100",
-  "price": 71000,
+  "price": 69256,
   "vendor": "Vedant Computers",
   "standard_name": "amd ryzen 9 9950x3d",
   "brand": "AMD",
@@ -2018,7 +2018,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://www.vedantcomputers.com/pc-components/processor/intel-core-i7-processor-14700f-bx8071514700f?limit=100",
-  "price": 32690,
+  "price": 32189,
   "vendor": "Vedant Computers",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -2032,7 +2032,7 @@
  {
   "name": "intel core i7 14700k",
   "link": "https://www.vedantcomputers.com/pc-components/processor/intel-core-i7-processor-14700k-bx8071514700k?limit=100",
-  "price": 43990,
+  "price": 43889,
   "vendor": "Vedant Computers",
   "standard_name": "intel core i7 14700k",
   "brand": "Intel",
@@ -2046,7 +2046,7 @@
  {
   "name": "intel core i9 14900k",
   "link": "https://www.vedantcomputers.com/pc-components/processor/intel-core-i9-processor-14900k-bx8071514900k?limit=100",
-  "price": 46690,
+  "price": 46639,
   "vendor": "Vedant Computers",
   "standard_name": "intel core i9 14900k",
   "brand": "Intel",
@@ -2102,7 +2102,7 @@
  {
   "name": "intel core ultra 7 265k",
   "link": "https://www.vedantcomputers.com/pc-components/processor/intel-core-ultra-7-265k-bx80768265k?limit=100",
-  "price": 32090,
+  "price": 31789,
   "vendor": "Vedant Computers",
   "standard_name": "intel core ultra 7 265k",
   "brand": "Intel",
@@ -2172,7 +2172,7 @@
  {
   "name": "amd ryzen 5 5600",
   "link": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-5600-processor-100-100000927box?limit=100",
-  "price": 13200,
+  "price": 13069,
   "vendor": "Vedant Computers",
   "standard_name": "amd ryzen 5 5600",
   "brand": "AMD",
@@ -2214,7 +2214,7 @@
  {
   "name": "amd ryzen 5 5600x",
   "link": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-5600x-processor-100-100000065box?limit=100",
-  "price": 14550,
+  "price": 14335,
   "vendor": "Vedant Computers",
   "standard_name": "amd ryzen 5 5600x",
   "brand": "AMD",
@@ -4930,7 +4930,7 @@
  {
   "name": "intel core ultra 5 250k",
   "link": "https://www.vedantcomputers.com/pc-components/processor/intel-core-ultra-5-250k-plus-bx80768250k?limit=100",
-  "price": 24650,
+  "price": 24289,
   "vendor": "Vedant Computers",
   "standard_name": "intel core ultra 5 250k",
   "brand": "Intel",
@@ -5224,7 +5224,7 @@
  {
   "name": "amd ryzen 7 5800x3d",
   "link": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-7-5800x3d-processor?limit=100",
-  "price": 36900,
+  "price": 36600,
   "vendor": "Vedant Computers",
   "standard_name": "amd ryzen 7 5800x3d",
   "brand": "AMD",
@@ -5770,7 +5770,7 @@
  {
   "name": "amd ryzen 5 5500",
   "link": "https://computechstore.in/product/amd-ryzen-5-5500-5th-gen-processor/",
-  "price": 9999,
+  "price": 9898,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 5500",
   "brand": "AMD",
@@ -9186,7 +9186,7 @@
  {
   "name": "amd ryzen 7 5800x3d",
   "link": "https://mdcomputers.in/product/amd-ryzen-7-5800x3d-desktop-processor-100-100000651pof",
-  "price": 36800,
+  "price": 36200,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 7 5800x3d",
   "brand": "AMD",
@@ -9522,7 +9522,7 @@
  {
   "name": "amd ryzen 5 5600gt",
   "link": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
-  "price": 20800,
+  "price": 20900,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 5 5600gt",
   "brand": "AMD",
@@ -10180,7 +10180,7 @@
  {
   "name": "intel core i3 14100f",
   "link": "https://www.vedantcomputers.com/pc-components/processor/intel-core-i3-processor-14100f-bx8071514100f?limit=100",
-  "price": 11299,
+  "price": 11170,
   "vendor": "Vedant Computers",
   "standard_name": "intel core i3 14100f",
   "brand": "Intel",

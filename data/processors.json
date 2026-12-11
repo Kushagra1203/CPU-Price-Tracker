@@ -198,7 +198,7 @@
  {
   "name": "amd ryzen 5 5600gt",
   "link": "https://elitehubs.com/products/amd-ryzen-5-5600gt-processor-with-radeon-graphics",
-  "price": 20795,
+  "price": 20895,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 5600gt",
   "brand": "AMD",
@@ -4804,7 +4804,7 @@
  {
   "name": "intel core ultra 5 250kf",
   "link": "https://www.pcstudio.in/product/intel-core-ultra-5-250kf-plus-processor-bx80768250kf/",
-  "price": 23180,
+  "price": 23400,
   "vendor": "PC Studio",
   "standard_name": "intel core ultra 5 250kf",
   "brand": "Intel",
@@ -4818,7 +4818,7 @@
  {
   "name": "intel core ultra 5 250k",
   "link": "https://www.pcstudio.in/product/intel-core-ultra-5-250k-plus-processor-bx80768250k/",
-  "price": 23400,
+  "price": 23180,
   "vendor": "PC Studio",
   "standard_name": "intel core ultra 5 250k",
   "brand": "Intel",
@@ -6162,7 +6162,7 @@
  {
   "name": "amd ryzen 9 9950x3d",
   "link": "https://computechstore.in/product/amd-ryzen-9-9950x3d-processor/",
-  "price": 68989,
+  "price": 68199,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 9 9950x3d",
   "brand": "AMD",
@@ -8262,7 +8262,7 @@
  {
   "name": "intel core ultra 5 250kf",
   "link": "https://sclgaming.in/product/intel-core-ultra-5-250kf-plus-processor-bx80768250kf/",
-  "price": 23130,
+  "price": 23350,
   "vendor": "SCL Gaming",
   "standard_name": "intel core ultra 5 250kf",
   "brand": "Intel",
@@ -8276,7 +8276,7 @@
  {
   "name": "intel core ultra 5 250k",
   "link": "https://sclgaming.in/product/intel-core-ultra-5-18-cores-250k-plus-processor/",
-  "price": 23350,
+  "price": 23130,
   "vendor": "SCL Gaming",
   "standard_name": "intel core ultra 5 250k",
   "brand": "Intel",
@@ -9242,7 +9242,7 @@
  {
   "name": "intel core i3 10105f",
   "link": "https://mdcomputers.in/product/intel-i3-10105f-bx8070110105f-desktop-processor",
-  "price": 9140,
+  "price": 9100,
   "vendor": "MDComputers",
   "standard_name": "intel core i3 10105f",
   "brand": "Intel",
@@ -9256,7 +9256,7 @@
  {
   "name": "intel core i3 12100f",
   "link": "https://mdcomputers.in/product/intel-core-i3-12100f-bx8071512100f-desktop-processor",
-  "price": 10650,
+  "price": 10500,
   "vendor": "MDComputers",
   "standard_name": "intel core i3 12100f",
   "brand": "Intel",
@@ -9284,7 +9284,7 @@
  {
   "name": "intel core i3 14100f",
   "link": "https://mdcomputers.in/product/intel-i3-14100f-bx8071514100f-desktop-processor",
-  "price": 11180,
+  "price": 10400,
   "vendor": "MDComputers",
   "standard_name": "intel core i3 14100f",
   "brand": "Intel",
@@ -9298,7 +9298,7 @@
  {
   "name": "intel core i5 10400f",
   "link": "https://mdcomputers.in/product/intel-i5-10400f-bx8070110400f-desktop-processor",
-  "price": 13249,
+  "price": 13250,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 10400f",
   "brand": "Intel",
@@ -9312,7 +9312,7 @@
  {
   "name": "intel core i3 12100",
   "link": "https://mdcomputers.in/product/intel-i3-12100-bx8071512100-desktop-processor",
-  "price": 13600,
+  "price": 13500,
   "vendor": "MDComputers",
   "standard_name": "intel core i3 12100",
   "brand": "Intel",
@@ -9326,7 +9326,7 @@
  {
   "name": "intel core ultra 5 225f",
   "link": "https://mdcomputers.in/product/intel-ultra-5-225f-bx80768225f-desktop-processor",
-  "price": 13399,
+  "price": 13000,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 5 225f",
   "brand": "Intel",
@@ -9340,7 +9340,7 @@
  {
   "name": "amd ryzen 5 5600",
   "link": "https://mdcomputers.in/product/amd-ryzen-5-5600-desktop-processor",
-  "price": 13079,
+  "price": 20449,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 5 5600",
   "brand": "AMD",
@@ -9354,7 +9354,7 @@
  {
   "name": "intel core i3 14100",
   "link": "https://mdcomputers.in/product/intel-i3-14100-bx8071514100-desktop-processor",
-  "price": 14300,
+  "price": 14000,
   "vendor": "MDComputers",
   "standard_name": "intel core i3 14100",
   "brand": "Intel",
@@ -9368,7 +9368,7 @@
  {
   "name": "intel core i5 12400f",
   "link": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
-  "price": 13950,
+  "price": 13800,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 12400f",
   "brand": "Intel",
@@ -9382,7 +9382,7 @@
  {
   "name": "intel core i5 10400",
   "link": "https://mdcomputers.in/product/intel-i5-10400-bx8070110400-desktop-processor",
-  "price": 14480,
+  "price": 14700,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 10400",
   "brand": "Intel",
@@ -9424,7 +9424,7 @@
  {
   "name": "intel core i5 14400f",
   "link": "https://mdcomputers.in/product/intel-i5-14400f-bx8071514400f-desktop-processor",
-  "price": 15550,
+  "price": 15300,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 14400f",
   "brand": "Intel",
@@ -9438,7 +9438,7 @@
  {
   "name": "intel core i5 13400f",
   "link": "https://mdcomputers.in/product/intel-i5-13400f-bx8071513400f-desktop-processor",
-  "price": 17700,
+  "price": 16800,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 13400f",
   "brand": "Intel",
@@ -9452,7 +9452,7 @@
  {
   "name": "intel core ultra 5 225",
   "link": "https://mdcomputers.in/product/intel-ultra-5-225-bx80768225-desktop-processor",
-  "price": 19199,
+  "price": 18900,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 5 225",
   "brand": "Intel",
@@ -9466,7 +9466,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://mdcomputers.in/product/amd-ryzen-5-9600x-100-100001405wof-desktop-processor",
-  "price": 19700,
+  "price": 19100,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -9508,7 +9508,7 @@
  {
   "name": "intel core ultra 5 245kf",
   "link": "https://mdcomputers.in/product/intel-ultra-5-245kf-bx80768245kf-desktop-processor",
-  "price": 20400,
+  "price": 20150,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 5 245kf",
   "brand": "Intel",
@@ -9536,7 +9536,7 @@
  {
   "name": "intel core i5 12400",
   "link": "https://mdcomputers.in/product/intel-core-i5-12400-bx8071512400-desktop-processor",
-  "price": 20849,
+  "price": 19200,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 12400",
   "brand": "Intel",
@@ -9564,7 +9564,7 @@
  {
   "name": "intel core i5 13400",
   "link": "https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor",
-  "price": 22500,
+  "price": 19700,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 13400",
   "brand": "Intel",
@@ -9592,7 +9592,7 @@
  {
   "name": "intel core ultra 5 250kf",
   "link": "https://mdcomputers.in/product/intel-ultra-5-250kf-plus-bx80768250kf-desktop-processor",
-  "price": 23500,
+  "price": 21900,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 5 250kf",
   "brand": "Intel",
@@ -9606,7 +9606,7 @@
  {
   "name": "intel core i5 14500",
   "link": "https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor",
-  "price": 24500,
+  "price": 24400,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 14500",
   "brand": "Intel",
@@ -9620,7 +9620,7 @@
  {
   "name": "intel core ultra 5 250k",
   "link": "https://mdcomputers.in/product/intel-ultra-5-250k-plus-bx80768250k-desktop-processor",
-  "price": 24299,
+  "price": 22600,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 5 250k",
   "brand": "Intel",
@@ -9648,7 +9648,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://mdcomputers.in/product/amd-ryzen-7-9700x-100-100001404wof-desktop-processor",
-  "price": 28800,
+  "price": 27200,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -9662,7 +9662,7 @@
  {
   "name": "intel core ultra 7 265kf",
   "link": "https://mdcomputers.in/product/intel-ultra-7-265kf-bx80768265kf-desktop-processor",
-  "price": 29000,
+  "price": 28800,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 7 265kf",
   "brand": "Intel",
@@ -9676,7 +9676,7 @@
  {
   "name": "intel core i7 12700kf",
   "link": "https://mdcomputers.in/product/intel-i7-12700kf-bx8071512700kf-desktop-processor",
-  "price": 31799,
+  "price": 31000,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 12700kf",
   "brand": "Intel",
@@ -9690,7 +9690,7 @@
  {
   "name": "intel core i5 14600k",
   "link": "https://mdcomputers.in/product/intel-i5-14600k-bx8071514600k-desktop-processor",
-  "price": 31799,
+  "price": 28400,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 14600k",
   "brand": "Intel",
@@ -9704,7 +9704,7 @@
  {
   "name": "intel core i7 12700f",
   "link": "https://mdcomputers.in/product/intel-i7-12700f-bx8071512700f-desktop-processor",
-  "price": 31299,
+  "price": 30200,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 12700f",
   "brand": "Intel",
@@ -9718,7 +9718,7 @@
  {
   "name": "intel core ultra 7 265k",
   "link": "https://mdcomputers.in/product/intel-ultra-7-265k-bx80768265k-desktop-processor",
-  "price": 31799,
+  "price": 31100,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 7 265k",
   "brand": "Intel",
@@ -9732,7 +9732,7 @@
  {
   "name": "intel core i7 12700",
   "link": "https://mdcomputers.in/product/intel-i7-12700-bx8071512700-desktop-processor",
-  "price": 32499,
+  "price": 30700,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 12700",
   "brand": "Intel",
@@ -9746,7 +9746,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://mdcomputers.in/product/intel-i7-14700f-bx8071514700f-desktop-processor",
-  "price": 32199,
+  "price": 32000,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -9774,7 +9774,7 @@
  {
   "name": "intel core ultra 7 270k",
   "link": "https://mdcomputers.in/product/intel-ultra-7-270k-plus-bx80768270k-desktop-processor",
-  "price": 35500,
+  "price": 33700,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 7 270k",
   "brand": "Intel",
@@ -9802,7 +9802,7 @@
  {
   "name": "intel core i7 12700k",
   "link": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
-  "price": 36800,
+  "price": 32700,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 12700k",
   "brand": "Intel",
@@ -9844,7 +9844,7 @@
  {
   "name": "intel core i7 14700kf",
   "link": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
-  "price": 38999,
+  "price": 38900,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700kf",
   "brand": "Intel",
@@ -9858,7 +9858,7 @@
  {
   "name": "intel core i7 14700",
   "link": "https://mdcomputers.in/product/intel-i7-14700-bx8071514700-desktop-processor",
-  "price": 42499,
+  "price": 34000,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700",
   "brand": "Intel",
@@ -9872,7 +9872,7 @@
  {
   "name": "intel core i7 14700k",
   "link": "https://mdcomputers.in/product/intel-i7-14700k-bx8071514700k-desktop-processor",
-  "price": 43899,
+  "price": 43300,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700k",
   "brand": "Intel",
@@ -9886,7 +9886,7 @@
  {
   "name": "intel core i9 14900kf",
   "link": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor",
-  "price": 46100,
+  "price": 45100,
   "vendor": "MDComputers",
   "standard_name": "intel core i9 14900kf",
   "brand": "Intel",
@@ -9900,7 +9900,7 @@
  {
   "name": "intel core i9 14900k",
   "link": "https://mdcomputers.in/product/intel-i9-14900k-bx8071514900k-desktop-processor",
-  "price": 46649,
+  "price": 46100,
   "vendor": "MDComputers",
   "standard_name": "intel core i9 14900k",
   "brand": "Intel",
@@ -9928,7 +9928,7 @@
  {
   "name": "amd ryzen 7 9850x3d",
   "link": "https://mdcomputers.in/product/amd-ryzen-7-9850x3d-100-100001973wof-desktop-processor",
-  "price": 53000,
+  "price": 52800,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 7 9850x3d",
   "brand": "AMD",
@@ -9956,7 +9956,7 @@
  {
   "name": "intel core ultra 9 285k",
   "link": "https://mdcomputers.in/product/intel-ultra-9-285k-bx80768285k-desktop-processor",
-  "price": 61499,
+  "price": 55300,
   "vendor": "MDComputers",
   "standard_name": "intel core ultra 9 285k",
   "brand": "Intel",
@@ -10190,5 +10190,19 @@
   "threads": 8,
   "base_clock_ghz": 3.5,
   "tdp_watt": 58
+ },
+ {
+  "name": "amd ryzen 7 5800x",
+  "link": "https://computechstore.in/product/amd-ryzen-7-5800x-processor/",
+  "price": 26499,
+  "vendor": "Computech Store",
+  "standard_name": "amd ryzen 7 5800x",
+  "brand": "AMD",
+  "generation": "AMD 5th Generation",
+  "series": "Ryzen 7",
+  "cores": 8,
+  "threads": 16,
+  "base_clock_ghz": 3.8,
+  "tdp_watt": 105
  }
 ]

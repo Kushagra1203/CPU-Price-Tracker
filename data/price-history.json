@@ -2892,26 +2892,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 6675,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 6639,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 6599,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 6380,
      "synthetic": false
     },
     {
@@ -2921,7 +2903,43 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 5929,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 6675,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 6639,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 6599,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 6380,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 6540,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 6452,
      "synthetic": false
@@ -3072,6 +3090,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 5449,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 5449,
      "synthetic": false
@@ -5046,24 +5070,36 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 8244,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 8849,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 8800,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 7299,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 8244,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 8849,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 8800,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 8553,
      "synthetic": false
@@ -7943,19 +7979,25 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 9898,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 10700,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 10765,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 10640,
      "synthetic": false
@@ -10626,24 +10668,36 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 20449,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 12980,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 13069,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 12699,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 13079,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 12980,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 13069,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 12756,
      "synthetic": false
@@ -11214,14 +11268,20 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 20500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 20999,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
-     "price": 20500,
+     "price": 20300,
      "synthetic": false
     }
    ]
@@ -13140,12 +13200,36 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 22599,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 19799,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 20895,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 20749,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 20900,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 22599,
      "synthetic": false
@@ -15972,26 +16056,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 15195,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 15049,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 14345,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 13480,
      "synthetic": false
     },
     {
@@ -16002,6 +16068,48 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 14345,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 13898,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 15195,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 15049,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 14345,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 13480,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 14335,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 14345,
      "synthetic": false
@@ -18893,25 +19001,37 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 14289,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 15169,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 14799,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 14499,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 14989,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 14857,
      "synthetic": false
@@ -19602,6 +19722,18 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 23775,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 23339,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 23775,
      "synthetic": false
@@ -23106,18 +23238,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 17935,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 17290,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 17933,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 16579,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 18243,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 17549,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 17935,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 17290,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 17933,
      "synthetic": false
@@ -25896,12 +26058,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 15345,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 15329,
      "synthetic": false
@@ -25914,18 +26070,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 15045,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 14989,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 14229,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 15345,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 15329,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 14900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 15045,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 14989,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 14960,
      "synthetic": false
@@ -28740,26 +28926,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 20795,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 20769,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 19799,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 20229,
      "synthetic": false
     },
     {
@@ -28770,6 +28938,48 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 19675,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 17399,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 20795,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 20769,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 19799,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 20229,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 20200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 19675,
      "synthetic": false
@@ -31698,12 +31908,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 18479,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 20499,
      "synthetic": false
@@ -31716,24 +31920,54 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 19100,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 19299,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 19690,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 18245,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 18479,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 20499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 19649,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 19100,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 19299,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 19690,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 20188,
      "synthetic": false
@@ -34140,30 +34374,42 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 22895,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 22900,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 26780,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 22400,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 22049,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 22895,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 22900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 26780,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 22400,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 22238,
      "synthetic": false
@@ -35253,6 +35499,18 @@
      "vendor": "Vedant Computers",
      "price": 16940,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 15499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 16940,
+     "synthetic": false
     }
    ]
   },
@@ -35262,6 +35520,12 @@
    "history": [
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 26499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 26499,
      "synthetic": false
@@ -38508,26 +38772,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 37999,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 37299,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 36200,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 37315,
      "synthetic": false
     },
     {
@@ -38537,7 +38783,43 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 35949,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 37999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 37299,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 36200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 37315,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 36600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 37100,
      "synthetic": false
@@ -41448,12 +41730,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 25123,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 26295,
      "synthetic": false
@@ -41466,18 +41742,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 25899,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 25889,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 21847,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 25123,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 26295,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 25759,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 25899,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 25889,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 26850,
      "synthetic": false
@@ -43296,18 +43602,30 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 36390,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 35299,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 36395,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "MDComputers",
-     "price": 36400,
+     "price": 35599,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 36390,
      "synthetic": false
@@ -46386,18 +46704,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 38600,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 40925,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 39190,
      "synthetic": false
@@ -46409,7 +46715,49 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 37689,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 39800,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 38829,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 38600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 40925,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 39190,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vishal Peripherals",
+     "price": 30181,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 42481,
      "synthetic": false
@@ -47393,13 +47741,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 26480,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 19675,
      "synthetic": false
@@ -49350,24 +49698,36 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 30695,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "MDComputers",
      "price": 29480,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 29849,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 30695,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 29480,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 30090,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 28900,
      "synthetic": false
@@ -52386,12 +52746,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 27499,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 29395,
      "synthetic": false
@@ -52404,18 +52758,48 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 28690,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 24337,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 27499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 29395,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 28749,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 27200,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 28299,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 28690,
      "synthetic": false
@@ -55368,12 +55752,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 45344,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 48495,
      "synthetic": false
@@ -55386,24 +55764,60 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 47480,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 47550,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 47240,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 47606,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 42995,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 45344,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 48495,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 47969,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 47480,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 47550,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 47240,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 47606,
      "synthetic": false
@@ -57641,13 +58055,31 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 52799,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 52995,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 52969,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 52800,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 54165,
      "synthetic": false
@@ -60642,26 +61074,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 34395,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 33999,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 34199,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 37350,
      "synthetic": false
     },
     {
@@ -60671,7 +61085,43 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 33424,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 34395,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 33999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 33599,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 37350,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 34039,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 34256,
      "synthetic": false
@@ -61109,7 +61559,7 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 66198,
      "synthetic": false
@@ -64002,24 +64452,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 38499,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 42130,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 38489,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 37849,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 40499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 40149,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 38499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 42130,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 38489,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 37868,
      "synthetic": false
@@ -66089,25 +66563,31 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 45199,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 57949,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 59845,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 60180,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 46325,
      "synthetic": false
@@ -68808,12 +69288,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 68199,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 71199,
      "synthetic": false
@@ -68825,25 +69299,49 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 69266,
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 62894,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 68199,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 71199,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 71149,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 70300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 77030,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 69256,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 70720,
      "synthetic": false
@@ -71160,12 +71658,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 92886,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 97595,
      "synthetic": false
@@ -71177,7 +71669,31 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 90688,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 92886,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 97595,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 97600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 98699,
      "synthetic": false
@@ -71328,6 +71844,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 118154,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 118154,
      "synthetic": false
@@ -72377,7 +72899,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 211974,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 212015,
      "synthetic": false
@@ -72642,12 +73170,24 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 522950,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 515364,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 509000,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 522950,
      "synthetic": false
@@ -72864,6 +73404,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 154888,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 154888,
      "synthetic": false
@@ -74099,7 +74645,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 502994,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 549389,
      "synthetic": false
@@ -74259,6 +74811,18 @@
      "vendor": "Vishal Peripherals",
      "price": 64263,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 89968,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vishal Peripherals",
+     "price": 64263,
+     "synthetic": false
     }
    ]
   },
@@ -74388,6 +74952,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 192884,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 192884,
      "synthetic": false
@@ -74541,6 +75111,18 @@
      "vendor": "Vishal Peripherals",
      "price": 179575,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 164959,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vishal Peripherals",
+     "price": 179575,
+     "synthetic": false
     }
    ]
   },
@@ -74622,6 +75204,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 399999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 399999,
      "synthetic": false
@@ -75174,6 +75762,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 271999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 271999,
      "synthetic": false
@@ -76157,7 +76751,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 346854,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 376775,
      "synthetic": false
@@ -76787,7 +77387,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 672464,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 768950,
      "synthetic": false
@@ -77411,7 +78017,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 908564,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 1040575,
      "synthetic": false
@@ -78047,7 +78659,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 169998,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 199888,
      "synthetic": false
@@ -78665,7 +79283,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 287084,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 299889,
      "synthetic": false
@@ -79284,6 +79908,18 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 427625,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 422884,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 427625,
      "synthetic": false
@@ -80022,12 +80658,24 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "The IT Depot",
+     "price": 830484,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 770144,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 824888,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 830484,
      "synthetic": false
@@ -80577,6 +81225,12 @@
      "vendor": "Computech Store",
      "price": 1218499,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 1218499,
+     "synthetic": false
     }
    ]
   },
@@ -80687,7 +81341,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 8199,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 7478,
      "synthetic": false
@@ -81629,13 +82289,19 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 9099,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 9145,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 9100,
      "synthetic": false
@@ -83339,13 +84005,31 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 13488,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 14200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 13499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 13500,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 14750,
      "synthetic": false
@@ -84827,15 +85511,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 10489,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 10645,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "MDComputers",
-     "price": 10500,
+     "price": 10199,
      "synthetic": false
     }
    ]
@@ -87702,36 +88392,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 16895,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 14269,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 13488,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 16895,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 14269,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 14000,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 15500,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 14290,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 12500,
      "synthetic": false
@@ -90222,36 +90924,54 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 11395,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 11369,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 10553,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 10179,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 11395,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 11369,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 10400,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 10595,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 11170,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 10553,
      "synthetic": false
@@ -91145,7 +91865,7 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 7983,
      "synthetic": false
@@ -92585,19 +93305,25 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 14999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 14845,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 14700,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 14790,
      "synthetic": false
@@ -93539,13 +94265,19 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 12977,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 13545,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 13250,
      "synthetic": false
@@ -96510,30 +97242,42 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 16099,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 22245,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 20899,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 14899,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 16099,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 22245,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 20899,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 19200,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 16699,
      "synthetic": false
@@ -99432,18 +100176,42 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 13781,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 13497,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 15595,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 14359,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 13800,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 14445,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 13781,
      "synthetic": false
@@ -100373,7 +101141,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 24669,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 19700,
      "synthetic": false
@@ -100815,6 +101589,12 @@
      "vendor": "MDComputers",
      "price": 16800,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 16800,
+     "synthetic": false
     }
    ]
   },
@@ -101249,7 +102029,7 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 27700,
      "synthetic": false
@@ -104046,20 +104826,38 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 18343,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 17488,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 18489,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 18000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 18099,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 17950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "Vishal Peripherals",
-     "price": 18343,
      "synthetic": false
     }
    ]
@@ -106926,26 +107724,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 14744,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 16969,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 15300,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 15410,
      "synthetic": false
     },
     {
@@ -106955,7 +107735,43 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 14399,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 14744,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 16969,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 15300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 15410,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 15250,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 15319,
      "synthetic": false
@@ -107597,9 +108413,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 22999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 24999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
-     "price": 24400,
+     "price": 24100,
      "synthetic": false
     }
    ]
@@ -110154,18 +110982,54 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 33660,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 29150,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 28388,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 29149,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 32399,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 31499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 28400,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 33660,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 29150,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 28388,
      "synthetic": false
@@ -112565,19 +113429,31 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 30399,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 34295,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 30700,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 34999,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 31463,
      "synthetic": false
@@ -114570,18 +115446,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 31900,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 30989,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 30181,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 29677,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 31895,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 30200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 31900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 30989,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 30181,
      "synthetic": false
@@ -116027,13 +116933,25 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 36795,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 36499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 32700,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 38500,
      "synthetic": false
@@ -117015,6 +117933,24 @@
      "vendor": "MDComputers",
      "price": 31000,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 29499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 31499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 31000,
+     "synthetic": false
     }
    ]
   },
@@ -117449,7 +118385,7 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 40999,
      "synthetic": false
@@ -119910,30 +120846,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 42495,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 34000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 50999,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 35200,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 36075,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 33988,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 42495,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 34000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 50999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 35200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 36075,
      "synthetic": false
@@ -122765,19 +123719,37 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 31398,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 33499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 32649,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 32000,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 34950,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 32189,
      "synthetic": false
@@ -125370,36 +126342,48 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 43889,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 38499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 41999,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Elitehubs",
      "price": 44499,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Ezpz Solutions",
      "price": 43749,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 43300,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 45150,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 43889,
      "synthetic": false
@@ -127307,9 +128291,27 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 37469,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 40998,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 38619,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
-     "price": 38900,
+     "price": 38099,
      "synthetic": false
     }
    ]
@@ -127895,7 +128897,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 74069,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 74150,
      "synthetic": false
@@ -128055,6 +129063,12 @@
      "vendor": "Computech Store",
      "price": 33638,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 33638,
+     "synthetic": false
     }
    ]
   },
@@ -128130,6 +129144,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 53169,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 53169,
      "synthetic": false
@@ -128211,6 +129231,12 @@
      "vendor": "Computech Store",
      "price": 50614,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 50614,
+     "synthetic": false
     }
    ]
   },
@@ -128289,6 +129315,12 @@
      "vendor": "Computech Store",
      "price": 39898,
      "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 39898,
+     "synthetic": false
     }
    ]
   },
@@ -128364,6 +129396,12 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Computech Store",
+     "price": 56398,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Computech Store",
      "price": 56398,
      "synthetic": false
@@ -128874,6 +129912,18 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 46700,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 46614,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 46700,
      "synthetic": false
@@ -131250,20 +132300,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 47199,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "MDComputers",
      "price": 46100,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 46950,
      "synthetic": false
     },
     {
@@ -131273,7 +132311,37 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 45994,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 47199,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 46100,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 46950,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 46639,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 46171,
      "synthetic": false
@@ -132612,18 +133680,30 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 47495,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 46029,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 45449,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 47495,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 46029,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 45100,
      "synthetic": false
@@ -136734,30 +137814,48 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 18299,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 19999,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 19190,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 18188,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 18299,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 19999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 18900,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 20500,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 19190,
      "synthetic": false
@@ -139548,24 +140646,54 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 13000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 14545,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 13389,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 12295,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 12988,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 13995,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 13549,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 12980,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 14545,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 13389,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 12295,
      "synthetic": false
@@ -143298,12 +144426,6 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Computech Store",
-     "price": 20969,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Elitehubs",
      "price": 22050,
      "synthetic": false
@@ -143315,13 +144437,37 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 20299,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 20969,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 22050,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 21849,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 21900,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 21699,
      "synthetic": false
@@ -144852,18 +145998,30 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 21899,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 20369,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 20124,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 21899,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 20369,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 20150,
      "synthetic": false
@@ -147197,13 +148355,31 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 22846,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 25300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 25069,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 22600,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 24289,
      "synthetic": false
@@ -148967,7 +150143,19 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 24199,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 23449,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 21900,
      "synthetic": false
@@ -151710,18 +152898,42 @@
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vedant Computers",
+     "price": 31789,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 29989,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 32999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 32049,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 31100,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "The IT Depot",
      "price": 31909,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "vendor": "Vedant Computers",
      "price": 31789,
      "synthetic": false
@@ -153114,18 +154326,30 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 28999,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 28949,
      "synthetic": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 28799,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 28999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 28949,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "MDComputers",
      "price": 28800,
      "synthetic": false
@@ -155646,24 +156870,54 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 33700,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 35660,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Vedant Computers",
      "price": 35490,
      "synthetic": false
     },
     {
      "date": "2026-12-11",
+     "vendor": "Vishal Peripherals",
+     "price": 31719,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 32488,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 36000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 35449,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 33500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 35660,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 35490,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
      "vendor": "Vishal Peripherals",
      "price": 31719,
      "synthetic": false
@@ -158610,26 +159864,8 @@
     },
     {
      "date": "2026-12-11",
-     "vendor": "Elitehubs",
-     "price": 61495,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
      "vendor": "Ezpz Solutions",
      "price": 61469,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "MDComputers",
-     "price": 55300,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-11",
-     "vendor": "The IT Depot",
-     "price": 55799,
      "synthetic": false
     },
     {
@@ -158642,6 +159878,42 @@
      "date": "2026-12-11",
      "vendor": "Vishal Peripherals",
      "price": 58113,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Computech Store",
+     "price": 54999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Elitehubs",
+     "price": 61495,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Ezpz Solutions",
+     "price": 61469,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "MDComputers",
+     "price": 55300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "The IT Depot",
+     "price": 55799,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-12",
+     "vendor": "Vedant Computers",
+     "price": 55160,
      "synthetic": false
     }
    ]

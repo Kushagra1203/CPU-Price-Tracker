@@ -2508,7 +2508,7 @@
  {
   "name": "amd ryzen 7 8700f",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-7-8700f-8-core-upto-5ghz-am5-processor",
-  "price": 19675,
+  "price": 19162,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 7 8700f",
   "brand": "AMD",
@@ -2606,7 +2606,7 @@
  {
   "name": "amd ryzen 5 3400g",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-5-3400g-processor-with-radeon-rx-vega-11-graphics",
-  "price": 8553,
+  "price": 8502,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 5 3400g",
   "brand": "AMD",
@@ -2662,7 +2662,7 @@
  {
   "name": "amd ryzen 3 3200g",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-3-3200g-4-core-upto-4-0ghz-am4-processor",
-  "price": 6452,
+  "price": 6350,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 3 3200g",
   "brand": "AMD",
@@ -2690,7 +2690,7 @@
  {
   "name": "amd ryzen 7 5800x3d",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-7-5800x3d-gaming-processor",
-  "price": 37100,
+  "price": 36587,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 7 5800x3d",
   "brand": "AMD",
@@ -4328,7 +4328,7 @@
  {
   "name": "amd ryzen 5 7600x",
   "link": "https://www.pcstudio.in/product/amd-ryzen-5-7600x-desktop-processor-up-to-5-3-ghz/",
-  "price": 17000,
+  "price": 16200,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 5 7600x",
   "brand": "AMD",
@@ -5658,7 +5658,7 @@
  {
   "name": "intel core ultra 7 270k",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-ultra-7-270k-plus-oem-processor-24-core-24-thread-up-to-5-50ghz-36mb-cache-lga1851",
-  "price": 31719,
+  "price": 29990,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core ultra 7 270k",
   "brand": "Intel",
@@ -5770,7 +5770,7 @@
  {
   "name": "amd ryzen 5 5500",
   "link": "https://computechstore.in/product/amd-ryzen-5-5500-5th-gen-processor/",
-  "price": 9898,
+  "price": 9894,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 5500",
   "brand": "AMD",
@@ -5854,7 +5854,7 @@
  {
   "name": "amd ryzen 5 7600x",
   "link": "https://computechstore.in/product/amd-ryzen-5-7600x/",
-  "price": 16579,
+  "price": 16148,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 7600x",
   "brand": "AMD",
@@ -5868,7 +5868,7 @@
  {
   "name": "amd ryzen 5 8500g",
   "link": "https://computechstore.in/product/amd-ryzen-5-8500g-processor/",
-  "price": 14229,
+  "price": 14224,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 8500g",
   "brand": "AMD",
@@ -5896,7 +5896,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://computechstore.in/product/amd-ryzen-5-9600x-processor/",
-  "price": 18245,
+  "price": 17999,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -5924,7 +5924,7 @@
  {
   "name": "amd ryzen 7 5700g",
   "link": "https://computechstore.in/product/amd-ryzen-7-5700g-processor/",
-  "price": 22049,
+  "price": 22038,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 5700g",
   "brand": "AMD",
@@ -5938,7 +5938,7 @@
  {
   "name": "amd ryzen 7 5700x",
   "link": "https://computechstore.in/product/amd-ryzen-7-5700x-100-100000926wof-oem/",
-  "price": 15499,
+  "price": 15497,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 5700x",
   "brand": "AMD",
@@ -5994,7 +5994,7 @@
  {
   "name": "amd ryzen 7 7700x",
   "link": "https://computechstore.in/product/amd-ryzen-7-7700x-100-100000591wof-oem/",
-  "price": 21847,
+  "price": 21841,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 7700x",
   "brand": "AMD",
@@ -6008,7 +6008,7 @@
  {
   "name": "amd ryzen 7 7800x3d",
   "link": "https://computechstore.in/product/amd-ryzen-7-7800x3d-processor/",
-  "price": 37689,
+  "price": 37687,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 7800x3d",
   "brand": "AMD",
@@ -6036,7 +6036,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://computechstore.in/product/amd-ryzen-7-9700x-processor/",
-  "price": 27499,
+  "price": 26699,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -6050,7 +6050,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://computechstore.in/product/amd-ryzen-7-9700x-100-100001404wof-oem/",
-  "price": 24337,
+  "price": 24328,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -6078,7 +6078,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://computechstore.in/product/amd-ryzen-7-9800x3d-100-100001084wof-oem/",
-  "price": 42995,
+  "price": 42799,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -6106,7 +6106,7 @@
  {
   "name": "amd ryzen 9 7900x",
   "link": "https://computechstore.in/product/amd-ryzen-9-7900x/",
-  "price": 33424,
+  "price": 33419,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 9 7900x",
   "brand": "AMD",
@@ -6120,7 +6120,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://computechstore.in/product/amd-ryzen-9-9900x-processor/",
-  "price": 37849,
+  "price": 37847,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -6134,7 +6134,7 @@
  {
   "name": "amd ryzen 9 9950x3d2",
   "link": "https://computechstore.in/product/amd-ryzen-9-9950x3d2-dual-edition-desktop-processor/",
-  "price": 92886,
+  "price": 92884,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 9 9950x3d2",
   "brand": "AMD",
@@ -6162,7 +6162,7 @@
  {
   "name": "amd ryzen 9 9950x3d",
   "link": "https://computechstore.in/product/amd-ryzen-9-9950x3d-processor/",
-  "price": 68199,
+  "price": 67998,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 9 9950x3d",
   "brand": "AMD",
@@ -6190,7 +6190,7 @@
  {
   "name": "amd ryzen 9 9950x",
   "link": "https://computechstore.in/product/amd-ryzen-9-9950x-processor/",
-  "price": 57949,
+  "price": 59444,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 9 9950x",
   "brand": "AMD",
@@ -6204,7 +6204,7 @@
  {
   "name": "amd ryzen 9 9950x",
   "link": "https://computechstore.in/product/amd-ryzen-9-9950x-oem-pack/",
-  "price": 45199,
+  "price": 45089,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 9 9950x",
   "brand": "AMD",
@@ -6722,7 +6722,7 @@
  {
   "name": "intel core i5 14600k",
   "link": "https://computechstore.in/product/intel-core-i5-14600k/",
-  "price": 29149,
+  "price": 28297,
   "vendor": "Computech Store",
   "standard_name": "intel core i5 14600k",
   "brand": "Intel",
@@ -6764,7 +6764,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://computechstore.in/product/intel-core-i7-14700f/",
-  "price": 31398,
+  "price": 31389,
   "vendor": "Computech Store",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -6918,7 +6918,7 @@
  {
   "name": "intel core i9 14900k",
   "link": "https://computechstore.in/product/intel-core-i9-14900k-desktop-processor/",
-  "price": 45994,
+  "price": 44998,
   "vendor": "Computech Store",
   "standard_name": "intel core i9 14900k",
   "brand": "Intel",
@@ -8976,7 +8976,7 @@
  {
   "name": "amd ryzen 5 7600x",
   "link": "https://sclgaming.in/product/amd-ryzen-5-7600x-desktop-processor-up-to-5-3-ghz-100-100000593wof/",
-  "price": 16950,
+  "price": 16150,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 5 7600x",
   "brand": "AMD",
@@ -9746,7 +9746,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://mdcomputers.in/product/intel-i7-14700f-bx8071514700f-desktop-processor",
-  "price": 32000,
+  "price": 31499,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -9760,7 +9760,7 @@
  {
   "name": "amd ryzen 9 7900x",
   "link": "https://mdcomputers.in/product/amd-ryzen-9-7900x-100-100000589wof-desktop-processor",
-  "price": 33599,
+  "price": 34199,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 9 7900x",
   "brand": "AMD",
@@ -9788,7 +9788,7 @@
  {
   "name": "amd ryzen 7 7700x3d",
   "link": "https://mdcomputers.in/product/amd-ryzen-7-7700x3d-100-100002235wof-desktop-processor",
-  "price": 35599,
+  "price": 36400,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 7 7700x3d",
   "brand": "AMD",
@@ -9844,7 +9844,7 @@
  {
   "name": "intel core i7 14700kf",
   "link": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
-  "price": 38099,
+  "price": 38900,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 14700kf",
   "brand": "Intel",
@@ -10204,5 +10204,19 @@
   "threads": 16,
   "base_clock_ghz": 3.8,
   "tdp_watt": 105
+ },
+ {
+  "name": "intel core i5 14400f",
+  "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i5-14400f-oem-processor",
+  "price": 13422,
+  "vendor": "Vishal Peripherals",
+  "standard_name": "intel core i5 14400f",
+  "brand": "Intel",
+  "generation": "Intel 14th Generation",
+  "series": "Intel Core i5",
+  "cores": 10,
+  "threads": 16,
+  "base_clock_ghz": 2.5,
+  "tdp_watt": 65
  }
 ]

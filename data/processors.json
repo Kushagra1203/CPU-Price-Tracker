@@ -16,7 +16,7 @@
  {
   "name": "amd ryzen 7 8700g",
   "link": "https://elitehubs.com/products/amd-ryzen-7-8700g-processor",
-  "price": 30695,
+  "price": 29478,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 7 8700g",
   "brand": "AMD",
@@ -86,7 +86,7 @@
  {
   "name": "intel core i3 14100",
   "link": "https://elitehubs.com/products/intel-i3-14100-processor",
-  "price": 16895,
+  "price": 13998,
   "vendor": "Elitehubs",
   "standard_name": "intel core i3 14100",
   "brand": "Intel",
@@ -100,7 +100,7 @@
  {
   "name": "intel core i3 14100f",
   "link": "https://elitehubs.com/products/intel-i3-14100f-processor",
-  "price": 11395,
+  "price": 10398,
   "vendor": "Elitehubs",
   "standard_name": "intel core i3 14100f",
   "brand": "Intel",
@@ -128,7 +128,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://elitehubs.com/products/amd-ryzen-5-9600x-9th-generation-processor-5-4-ghz-6-cores-12-threads_",
-  "price": 20499,
+  "price": 19098,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -142,7 +142,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://elitehubs.com/products/amd-ryzen-7-9700x-9th-generation-processor-5-5-ghz-8-cores-16-threads",
-  "price": 29395,
+  "price": 27198,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -156,7 +156,7 @@
  {
   "name": "amd ryzen 9 9950x",
   "link": "https://elitehubs.com/products/amd-ryzen-9-9950x-9th-generation-processor-5-7-ghz-16-cores-24-threads",
-  "price": 59845,
+  "price": 58898,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 9 9950x",
   "brand": "AMD",
@@ -170,7 +170,7 @@
  {
   "name": "amd ryzen 5 8500g",
   "link": "https://elitehubs.com/products/amd-ryzen-5-8500g-am5-processor",
-  "price": 15345,
+  "price": 14898,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 8500g",
   "brand": "AMD",
@@ -184,7 +184,7 @@
  {
   "name": "amd ryzen 5 8600g",
   "link": "https://elitehubs.com/products/amd-ryzen-5-8600g-am5-processor",
-  "price": 20795,
+  "price": 19797,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 8600g",
   "brand": "AMD",
@@ -212,7 +212,7 @@
  {
   "name": "amd ryzen 5 5600x",
   "link": "https://elitehubs.com/products/amd-ryzen-5-5600x-processor",
-  "price": 15195,
+  "price": 14343,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 5600x",
   "brand": "AMD",
@@ -226,7 +226,7 @@
  {
   "name": "intel core i3 12100f",
   "link": "https://elitehubs.com/products/intel-core-i3-12100f-desktop-processor",
-  "price": 10645,
+  "price": 10498,
   "vendor": "Elitehubs",
   "standard_name": "intel core i3 12100f",
   "brand": "Intel",
@@ -254,7 +254,7 @@
  {
   "name": "amd ryzen 9 7900x",
   "link": "https://elitehubs.com/products/amd-ryzen-9-7900x-processor",
-  "price": 34395,
+  "price": 34197,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 9 7900x",
   "brand": "AMD",
@@ -282,7 +282,7 @@
  {
   "name": "intel core i9 14900k",
   "link": "https://elitehubs.com/products/intel-core-i9-14900k-processor",
-  "price": 47199,
+  "price": 46098,
   "vendor": "Elitehubs",
   "standard_name": "intel core i9 14900k",
   "brand": "Intel",
@@ -296,7 +296,7 @@
  {
   "name": "amd ryzen 3 3200g",
   "link": "https://elitehubs.com/products/amd-ryzen-3-3200g-apu",
-  "price": 6675,
+  "price": 6597,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 3 3200g",
   "brand": "AMD",
@@ -324,7 +324,7 @@
  {
   "name": "intel core ultra 5 245k",
   "link": "https://elitehubs.com/products/intel-core-ultra-245k-5th-generation-processor-5-2-ghz-14-cores-14-threads",
-  "price": 22050,
+  "price": 21898,
   "vendor": "Elitehubs",
   "standard_name": "intel core ultra 5 245k",
   "brand": "Intel",
@@ -338,7 +338,7 @@
  {
   "name": "intel core ultra 7 265k",
   "link": "https://elitehubs.com/products/intel-core-ultra-265k-7th-generation-processor-5-5-ghz-20-cores-20-threads",
-  "price": 32999,
+  "price": 31098,
   "vendor": "Elitehubs",
   "standard_name": "intel core ultra 7 265k",
   "brand": "Intel",
@@ -996,7 +996,7 @@
  {
   "name": "intel core ultra 7 265k",
   "link": "https://www.theitdepot.com/Processor?product_id=6128",
-  "price": 31909,
+  "price": 30499,
   "vendor": "The IT Depot",
   "standard_name": "intel core ultra 7 265k",
   "brand": "Intel",
@@ -2424,7 +2424,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-9-9900x-12-core-upto-5-6ghz-am5-processor",
-  "price": 37868,
+  "price": 37612,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -2438,7 +2438,7 @@
  {
   "name": "intel core i5 12400f",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i5-12400f-12th-gen-6-core-upto-4-4ghz-lga1700-processor",
-  "price": 13781,
+  "price": 13627,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i5 12400f",
   "brand": "Intel",
@@ -2564,7 +2564,7 @@
  {
   "name": "intel core i5 14400",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i5-14400-desktop-processor-10-cores-up-to-4-7-ghz",
-  "price": 18343,
+  "price": 18137,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i5 14400",
   "brand": "Intel",
@@ -2578,7 +2578,7 @@
  {
   "name": "intel core i9 14900k",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i9-14900k-14th-gen-24-core-upto-6ghz-lga1700-processor",
-  "price": 46171,
+  "price": 45300,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i9 14900k",
   "brand": "Intel",
@@ -2676,7 +2676,7 @@
  {
   "name": "amd ryzen 7 7800x3d",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-7-7800x-3d-8-core-upto-5-0ghz-am5-processor",
-  "price": 42481,
+  "price": 40175,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 7 7800x3d",
   "brand": "AMD",
@@ -2732,7 +2732,7 @@
  {
   "name": "amd ryzen 7 7800x3d",
   "link": "https://vishalperipherals.com/collections/processors/products/amd-ryzen-7-7800x3d-oem-pack-processor",
-  "price": 30181,
+  "price": 29925,
   "vendor": "Vishal Peripherals",
   "standard_name": "amd ryzen 7 7800x3d",
   "brand": "AMD",
@@ -2746,7 +2746,7 @@
  {
   "name": "intel core i3 10100f",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i3-10100f-oem-processor",
-  "price": 7478,
+  "price": 6862,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i3 10100f",
   "brand": "Intel",
@@ -2788,7 +2788,7 @@
  {
   "name": "intel core i3 14100",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i3-14100-oem-processor",
-  "price": 12500,
+  "price": 11475,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i3 14100",
   "brand": "Intel",
@@ -3362,7 +3362,7 @@
  {
   "name": "intel core ultra 9 285k",
   "link": "https://elitehubs.com/products/intel-core-ultra-285k-9th-generation-processor-5-7-ghz-24-core-24-threads",
-  "price": 61495,
+  "price": 55298,
   "vendor": "Elitehubs",
   "standard_name": "intel core ultra 9 285k",
   "brand": "Intel",
@@ -3376,7 +3376,7 @@
  {
   "name": "intel core ultra 7 265kf",
   "link": "https://elitehubs.com/products/intel-core-ultra-265kf-7-generation-processor-5-50-ghz-20-core-20-threads",
-  "price": 28999,
+  "price": 28798,
   "vendor": "Elitehubs",
   "standard_name": "intel core ultra 7 265kf",
   "brand": "Intel",
@@ -3390,7 +3390,7 @@
  {
   "name": "intel core i7 14700k",
   "link": "https://elitehubs.com/products/intel-core-i7-14700k-processor",
-  "price": 44499,
+  "price": 43298,
   "vendor": "Elitehubs",
   "standard_name": "intel core i7 14700k",
   "brand": "Intel",
@@ -3404,7 +3404,7 @@
  {
   "name": "intel core i7 14700",
   "link": "https://elitehubs.com/products/intel-i7-14700-processor",
-  "price": 42495,
+  "price": 33998,
   "vendor": "Elitehubs",
   "standard_name": "intel core i7 14700",
   "brand": "Intel",
@@ -3418,7 +3418,7 @@
  {
   "name": "amd ryzen 5 7600x",
   "link": "https://elitehubs.com/products/amd-ryzen-5-7600x-processor",
-  "price": 18243,
+  "price": 16898,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 7600x",
   "brand": "AMD",
@@ -3432,7 +3432,7 @@
  {
   "name": "intel core i9 14900kf",
   "link": "https://elitehubs.com/products/intel-core-i9-14900kf-processor",
-  "price": 47495,
+  "price": 45098,
   "vendor": "Elitehubs",
   "standard_name": "intel core i9 14900kf",
   "brand": "Intel",
@@ -3474,7 +3474,7 @@
  {
   "name": "intel core i7 12700",
   "link": "https://elitehubs.com/products/intel-core-i7-12700-processor",
-  "price": 34295,
+  "price": 30698,
   "vendor": "Elitehubs",
   "standard_name": "intel core i7 12700",
   "brand": "Intel",
@@ -3488,7 +3488,7 @@
  {
   "name": "amd ryzen 7 7700x",
   "link": "https://elitehubs.com/products/amd-ryzen-7-7700x-processor",
-  "price": 26295,
+  "price": 25897,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 7 7700x",
   "brand": "AMD",
@@ -3516,7 +3516,7 @@
  {
   "name": "intel core i5 12400f",
   "link": "https://elitehubs.com/products/intel-core-i5-12400f-desktop-processor",
-  "price": 15595,
+  "price": 13798,
   "vendor": "Elitehubs",
   "standard_name": "intel core i5 12400f",
   "brand": "Intel",
@@ -3544,7 +3544,7 @@
  {
   "name": "intel core i7 14700kf",
   "link": "https://elitehubs.com/products/intel-core-i7-14700kf-processor",
-  "price": 40998,
+  "price": 38898,
   "vendor": "Elitehubs",
   "standard_name": "intel core i7 14700kf",
   "brand": "Intel",
@@ -3558,7 +3558,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://elitehubs.com/products/intel-i7-14700f-processor",
-  "price": 33499,
+  "price": 31497,
   "vendor": "Elitehubs",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -3572,7 +3572,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://elitehubs.com/products/amd-ryzen-7-9800x3d-9th-generation-processor-4-7ghz-8-cores-16-threads",
-  "price": 48495,
+  "price": 47478,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -3586,7 +3586,7 @@
  {
   "name": "intel core i5 14600k",
   "link": "https://elitehubs.com/products/intel-core-i5-14600k-processor",
-  "price": 32399,
+  "price": 28398,
   "vendor": "Elitehubs",
   "standard_name": "intel core i5 14600k",
   "brand": "Intel",
@@ -3614,7 +3614,7 @@
  {
   "name": "amd ryzen 7 7800x3d",
   "link": "https://elitehubs.com/products/amd-ryzen-7-7800x3d-processor",
-  "price": 39800,
+  "price": 38598,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 7 7800x3d",
   "brand": "AMD",
@@ -3670,7 +3670,7 @@
  {
   "name": "intel core ultra 5 245kf",
   "link": "https://elitehubs.com/products/intel-core-ultra-5-245kf-processor-5-2-ghz-14-cores-14-threads",
-  "price": 21899,
+  "price": 20148,
   "vendor": "Elitehubs",
   "standard_name": "intel core ultra 5 245kf",
   "brand": "Intel",
@@ -3684,7 +3684,7 @@
  {
   "name": "amd ryzen 9 9950x3d",
   "link": "https://elitehubs.com/products/amd-ryzen-9-9950x3d-9th-generation-processors-5-7ghz-16core-32-threads",
-  "price": 71199,
+  "price": 70298,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 9 9950x3d",
   "brand": "AMD",
@@ -3698,7 +3698,7 @@
  {
   "name": "intel core ultra 5 225",
   "link": "https://elitehubs.com/products/intel-core-ultra-5-225-processor-4-9-ghz-10-core-10-threads",
-  "price": 19999,
+  "price": 18898,
   "vendor": "Elitehubs",
   "standard_name": "intel core ultra 5 225",
   "brand": "Intel",
@@ -3712,7 +3712,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://elitehubs.com/products/amd-ryzen-9-9900x-5th-generation-processor-4-4-ghz-12-cores-24-threads",
-  "price": 40499,
+  "price": 38497,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -4538,7 +4538,7 @@
  {
   "name": "amd ryzen 7 9850x3d",
   "link": "https://elitehubs.com/products/amd-ryzen-7-9850x3d-9th-generation-processor-5-6ghz-8-cores-16-threads",
-  "price": 52995,
+  "price": 52798,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 7 9850x3d",
   "brand": "AMD",
@@ -5098,7 +5098,7 @@
  {
   "name": "intel core i5 12400",
   "link": "https://elitehubs.com/products/intel-core-i5-12400-desktop-processor",
-  "price": 22245,
+  "price": 19198,
   "vendor": "Elitehubs",
   "standard_name": "intel core i5 12400",
   "brand": "Intel",
@@ -5112,7 +5112,7 @@
  {
   "name": "intel core ultra 5 225f",
   "link": "https://elitehubs.com/products/intel-core-ultra-5-225f-5th-generation-processor-4-9ghz-10-cores-10-threads",
-  "price": 13995,
+  "price": 12998,
   "vendor": "Elitehubs",
   "standard_name": "intel core ultra 5 225f",
   "brand": "Intel",
@@ -5252,7 +5252,7 @@
  {
   "name": "intel core ultra 9 285k",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-ultra-9-285k-processor",
-  "price": 58113,
+  "price": 51450,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core ultra 9 285k",
   "brand": "Intel",
@@ -5266,7 +5266,7 @@
  {
   "name": "intel core i3 14100f",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i3-14100f-desktop-processor",
-  "price": 10553,
+  "price": 10347,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i3 14100f",
   "brand": "Intel",
@@ -5518,7 +5518,7 @@
  {
   "name": "intel core i7 12700f",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i7-12700f-12th-gen-12-core-upto-4-9ghz-lga1700-processor",
-  "price": 30181,
+  "price": 29668,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i7 12700f",
   "brand": "Intel",
@@ -5532,7 +5532,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i7-14700f-desktop-processor",
-  "price": 32231,
+  "price": 31718,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -8178,7 +8178,7 @@
  {
   "name": "intel core i7 12700k",
   "link": "https://elitehubs.com/products/intel-core-i7-12700k-12th-gen-alder-lake-processor-bx8071512700k",
-  "price": 36795,
+  "price": 32698,
   "vendor": "Elitehubs",
   "standard_name": "intel core i7 12700k",
   "brand": "Intel",
@@ -8290,7 +8290,7 @@
  {
   "name": "amd ryzen 5 7500x3d",
   "link": "https://sclgaming.in/product/amd-ryzen-5-7500x3d-desktop-processor-tray-100-000001904/",
-  "price": 23950,
+  "price": 22950,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 5 7500x3d",
   "brand": "AMD",
@@ -9018,7 +9018,7 @@
  {
   "name": "amd ryzen 7 5800x3d",
   "link": "https://sclgaming.in/product/amd-ryzen-7-5800x3d-processor-upto-4-5ghz-100mb-cache/",
-  "price": 38849,
+  "price": 33330,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 7 5800x3d",
   "brand": "AMD",
@@ -9494,7 +9494,7 @@
  {
   "name": "intel core i5 14400",
   "link": "https://mdcomputers.in/product/intel-i5-14400-bx8071514400-desktop-processor",
-  "price": 18000,
+  "price": 18100,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 14400",
   "brand": "Intel",
@@ -10217,6 +10217,34 @@
   "cores": 10,
   "threads": 16,
   "base_clock_ghz": 2.5,
+  "tdp_watt": 65
+ },
+ {
+  "name": "amd ryzen 5 5600g",
+  "link": "https://computechstore.in/product/amd-ryzen-5-5600g-processor/",
+  "price": 19649,
+  "vendor": "Computech Store",
+  "standard_name": "amd ryzen 5 5600g",
+  "brand": "AMD",
+  "generation": "AMD 5th Generation",
+  "series": "Ryzen 5",
+  "cores": 6,
+  "threads": 12,
+  "base_clock_ghz": 3.9,
+  "tdp_watt": 65
+ },
+ {
+  "name": "amd ryzen 5 3400g",
+  "link": "https://sclgaming.in/product/amd-ryzen-5-3400g-open-box-oem-processor-with-rx-vega-11-graphics-up-to-4-2-ghz-6-mb-cache/",
+  "price": 7399,
+  "vendor": "SCL Gaming",
+  "standard_name": "amd ryzen 5 3400g",
+  "brand": "AMD",
+  "generation": "AMD 3rd Generation",
+  "series": "Ryzen 5",
+  "cores": 4,
+  "threads": 8,
+  "base_clock_ghz": 3.7,
   "tdp_watt": 65
  }
 ]

@@ -3006,12 +3006,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 6600,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 6102,
      "synthetic": false
@@ -3044,6 +3038,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 6599,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 6650,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 6600,
      "synthetic": false
     },
     {
@@ -5336,6 +5342,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 8849,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 8600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 7399,
      "synthetic": false
     },
     {
@@ -8315,12 +8333,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 10650,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 9894,
@@ -8330,6 +8342,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 10700,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 10700,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 10650,
      "synthetic": false
     },
     {
@@ -11094,12 +11118,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 13150,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 13069,
      "synthetic": false
@@ -11114,6 +11132,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 13079,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 13200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 13150,
      "synthetic": false
     },
     {
@@ -13734,18 +13764,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 20990,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 20940,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 22599,
      "synthetic": false
@@ -13772,6 +13790,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 20900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 20990,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 20940,
      "synthetic": false
     },
     {
@@ -16710,12 +16740,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 14750,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 14335,
      "synthetic": false
@@ -16748,6 +16772,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 14345,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 14800,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 14750,
      "synthetic": false
     },
     {
@@ -19751,18 +19787,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 14980,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 15250,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 14289,
@@ -19778,6 +19802,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 14799,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 14980,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 15250,
      "synthetic": false
     },
     {
@@ -20532,18 +20568,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 24000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 22950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vishal Peripherals",
      "price": 23775,
      "synthetic": false
@@ -20552,6 +20576,18 @@
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 23339,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 24000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 22950,
      "synthetic": false
     },
     {
@@ -24162,12 +24198,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 16150,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 17290,
      "synthetic": false
@@ -24200,6 +24230,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 16900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 16200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 16150,
      "synthetic": false
     },
     {
@@ -27114,18 +27156,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 15030,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 14980,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 14989,
      "synthetic": false
@@ -27152,6 +27182,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 14900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 15030,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 14980,
      "synthetic": false
     },
     {
@@ -30096,18 +30138,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 20000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 19950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 20200,
      "synthetic": false
@@ -30140,6 +30170,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 19799,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 20000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 19950,
      "synthetic": false
     },
     {
@@ -33216,18 +33258,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 19000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 18950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 19690,
      "synthetic": false
@@ -33260,6 +33290,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 19100,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 19000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 18950,
      "synthetic": false
     },
     {
@@ -33365,7 +33407,7 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 23940,
      "synthetic": false
@@ -35784,12 +35826,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 22850,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 22400,
      "synthetic": false
@@ -35810,6 +35846,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 22900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 22900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 22850,
      "synthetic": false
     },
     {
@@ -36954,18 +37002,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 15700,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 15650,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 16940,
      "synthetic": false
@@ -36974,6 +37010,18 @@
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 15497,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 15700,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 15650,
      "synthetic": false
     },
     {
@@ -40368,20 +40416,8 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 36000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "SCL Gaming",
      "price": 33330,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 35950,
      "synthetic": false
     },
     {
@@ -40412,6 +40448,24 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 36200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 36000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 33330,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 35950,
      "synthetic": false
     },
     {
@@ -40517,7 +40571,7 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 30999,
      "synthetic": false
@@ -43476,12 +43530,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 26900,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 25889,
      "synthetic": false
@@ -43514,6 +43562,24 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 25899,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 25500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 25450,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 26900,
      "synthetic": false
     },
     {
@@ -45408,18 +45474,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 36000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 35950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 36390,
      "synthetic": false
@@ -45440,6 +45494,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 36400,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 36000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 35950,
      "synthetic": false
     },
     {
@@ -48654,12 +48720,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 38550,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 39190,
      "synthetic": false
@@ -48692,6 +48752,24 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 38600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 38600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 29950,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 38550,
      "synthetic": false
     },
     {
@@ -49739,13 +49817,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 25900,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 25850,
      "synthetic": false
@@ -51791,18 +51869,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 30590,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 30540,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 29849,
@@ -51818,6 +51884,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 29480,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 30590,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 30540,
      "synthetic": false
     },
     {
@@ -54978,20 +55056,8 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 27000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "SCL Gaming",
      "price": 24990,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 26950,
      "synthetic": false
     },
     {
@@ -55040,6 +55106,24 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 27200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 27000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 24990,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 26950,
      "synthetic": false
     },
     {
@@ -58146,18 +58230,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 46550,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 46500,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 50976,
      "synthetic": false
@@ -58202,6 +58274,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 47480,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 46550,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 46500,
      "synthetic": false
     },
     {
@@ -60539,18 +60623,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 52870,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 52930,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 52799,
@@ -60572,6 +60644,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 52800,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 52870,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 52930,
      "synthetic": false
     },
     {
@@ -63690,12 +63774,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 33950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 34039,
      "synthetic": false
@@ -63722,6 +63800,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 34199,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 34000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 33950,
      "synthetic": false
     },
     {
@@ -67188,18 +67278,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 38000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 37950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 38489,
      "synthetic": false
@@ -67226,6 +67304,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 38499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 38000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 37950,
      "synthetic": false
     },
     {
@@ -72276,18 +72366,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 69000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 68950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 66960,
      "synthetic": false
@@ -72320,6 +72398,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 70300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 69000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 68950,
      "synthetic": false
     },
     {
@@ -74753,18 +74843,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 96650,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 98350,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 90688,
@@ -74786,6 +74864,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 97600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 96650,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 98350,
      "synthetic": false
     },
     {
@@ -76067,21 +76157,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
+     "vendor": "Computech Store",
+     "price": 211974,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 258000,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 257950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-16",
-     "vendor": "Computech Store",
-     "price": 211974,
      "synthetic": false
     },
     {
@@ -76655,15 +76745,15 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 154527,
+     "date": "2026-12-16",
+     "vendor": "Computech Store",
+     "price": 154888,
      "synthetic": false
     },
     {
      "date": "2026-12-16",
-     "vendor": "Computech Store",
-     "price": 154888,
+     "vendor": "SCL Gaming",
+     "price": 154527,
      "synthetic": false
     },
     {
@@ -77237,13 +77327,13 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 258400,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 258350,
      "synthetic": false
@@ -77981,18 +78071,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 520000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 519950,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 502994,
@@ -78002,6 +78080,18 @@
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 549389,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 520000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 519950,
      "synthetic": false
     },
     {
@@ -79217,21 +79307,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
+     "vendor": "Computech Store",
+     "price": 271999,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 272500,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 272450,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-16",
-     "vendor": "Computech Store",
-     "price": 271999,
      "synthetic": false
     }
    ]
@@ -80249,21 +80339,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
+     "vendor": "Computech Store",
+     "price": 346854,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 388100,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 388050,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-16",
-     "vendor": "Computech Store",
-     "price": 346854,
      "synthetic": false
     },
     {
@@ -80933,21 +81023,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
+     "vendor": "Computech Store",
+     "price": 672464,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 752000,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 751950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-16",
-     "vendor": "Computech Store",
-     "price": 672464,
      "synthetic": false
     },
     {
@@ -81611,21 +81701,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
+     "vendor": "Computech Store",
+     "price": 908564,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 985000,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 984950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-16",
-     "vendor": "Computech Store",
-     "price": 908564,
      "synthetic": false
     },
     {
@@ -82301,18 +82391,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 184000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 183950,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 169998,
@@ -82322,6 +82400,18 @@
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 199888,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 184000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 183950,
      "synthetic": false
     }
    ]
@@ -82973,18 +83063,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 297000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 296950,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 287084,
@@ -82994,6 +83072,18 @@
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 299889,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 297000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 296950,
      "synthetic": false
     }
    ]
@@ -83646,18 +83736,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 427000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 426950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vishal Peripherals",
      "price": 427625,
      "synthetic": false
@@ -83666,6 +83744,18 @@
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 422884,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 427000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 426950,
      "synthetic": false
     },
     {
@@ -84456,18 +84546,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 828000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 827950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "The IT Depot",
      "price": 830484,
      "synthetic": false
@@ -84482,6 +84560,18 @@
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 824888,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 828000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 827950,
      "synthetic": false
     },
     {
@@ -85061,21 +85151,21 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
+     "vendor": "Computech Store",
+     "price": 1218499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "PC Studio",
      "price": 1215000,
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 1214950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-16",
-     "vendor": "Computech Store",
-     "price": 1218499,
      "synthetic": false
     }
    ]
@@ -87989,12 +88079,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 14899,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 13484,
@@ -88016,6 +88100,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 13500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 17200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 14899,
      "synthetic": false
     },
     {
@@ -89561,12 +89657,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 10520,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 10489,
@@ -89582,6 +89672,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 10500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 10570,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 10520,
      "synthetic": false
     },
     {
@@ -92568,18 +92670,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 14250,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 16999,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 12906,
      "synthetic": false
@@ -92606,6 +92696,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 14000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 14250,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 16999,
      "synthetic": false
     },
     {
@@ -95232,18 +95334,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 10700,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 11990,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vishal Peripherals",
      "price": 10553,
      "synthetic": false
@@ -95270,6 +95360,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 10400,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 10700,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 11990,
      "synthetic": false
     },
     {
@@ -98789,7 +98891,7 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "vendor": "SCL Gaming",
      "price": 16990,
      "synthetic": false
@@ -101784,12 +101886,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 20850,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 17766,
      "synthetic": false
@@ -101822,6 +101918,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 19200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 20900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 20850,
      "synthetic": false
     },
     {
@@ -104826,12 +104934,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 14250,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vishal Peripherals",
      "price": 13781,
      "synthetic": false
@@ -104858,6 +104960,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 13800,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 14300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 14250,
      "synthetic": false
     },
     {
@@ -109614,18 +109728,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 18250,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 18200,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 17550,
      "synthetic": false
@@ -109652,6 +109754,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 18100,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 18250,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 18200,
      "synthetic": false
     },
     {
@@ -112260,12 +112374,6 @@
     },
     {
      "date": "2026-12-02",
-     "vendor": "Elitehubs",
-     "price": 17095,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-02",
      "vendor": "MDComputers",
      "price": 17000,
      "synthetic": false
@@ -112656,18 +112764,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 15600,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 18990,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 15250,
      "synthetic": false
@@ -112692,6 +112788,12 @@
     },
     {
      "date": "2026-12-16",
+     "vendor": "Elitehubs",
+     "price": 15298,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "Ezpz Solutions",
      "price": 16969,
      "synthetic": false
@@ -112700,6 +112802,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 15300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 15600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 18990,
      "synthetic": false
     },
     {
@@ -113405,12 +113519,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 24500,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 22988,
@@ -113426,6 +113534,12 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 24100,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 24500,
      "synthetic": false
     }
    ]
@@ -116124,6 +116238,12 @@
     },
     {
      "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 31700,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
      "vendor": "Shweta Computers",
      "price": 31212,
      "synthetic": false
@@ -118643,12 +118763,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 32450,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 30388,
@@ -118664,6 +118778,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 30700,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 32500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 32450,
      "synthetic": false
     },
     {
@@ -120782,6 +120908,12 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 30200,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 31730,
      "synthetic": false
     },
     {
@@ -126378,18 +126510,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 35500,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 35450,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 36072,
      "synthetic": false
@@ -126416,6 +126536,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 34000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 35500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 35450,
      "synthetic": false
     },
     {
@@ -129365,18 +129497,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 32500,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 32450,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 31389,
@@ -129398,6 +129518,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 31499,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 32500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 32450,
      "synthetic": false
     },
     {
@@ -132114,18 +132246,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 43500,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 43450,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 43889,
      "synthetic": false
@@ -132158,6 +132278,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 43300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 43500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 43450,
      "synthetic": false
     },
     {
@@ -134147,18 +134279,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 40280,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 40230,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 37464,
@@ -134180,6 +134300,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 38900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 40280,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 40230,
      "synthetic": false
     },
     {
@@ -138416,6 +138548,12 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 46100,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 46500,
      "synthetic": false
     },
     {
@@ -144054,18 +144192,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 19000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 18950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 19190,
      "synthetic": false
@@ -144086,6 +144212,24 @@
      "date": "2026-12-16",
      "vendor": "Elitehubs",
      "price": 18898,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "MDComputers",
+     "price": 18900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 19000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 18950,
      "synthetic": false
     },
     {
@@ -146994,18 +147138,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 13150,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 13100,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 13389,
      "synthetic": false
@@ -147038,6 +147170,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 13000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 13150,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 13100,
      "synthetic": false
     },
     {
@@ -150893,18 +151037,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 21900,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 21850,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 20299,
@@ -150932,6 +151064,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 21900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 21900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 21850,
      "synthetic": false
     },
     {
@@ -152543,18 +152687,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 20180,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 20130,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 20119,
@@ -152576,6 +152708,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 20150,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 20180,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 20130,
      "synthetic": false
     },
     {
@@ -154991,18 +155135,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 23180,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 23130,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Computech Store",
      "price": 22846,
@@ -155024,6 +155156,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 22600,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 23180,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 23130,
      "synthetic": false
     },
     {
@@ -156845,18 +156989,6 @@
      "synthetic": false
     },
     {
-     "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 23400,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 23350,
-     "synthetic": false
-    },
-    {
      "date": "2026-12-16",
      "vendor": "Elitehubs",
      "price": 24199,
@@ -156872,6 +157004,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 21900,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 23400,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 23350,
      "synthetic": false
     }
    ]
@@ -159702,18 +159846,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 31300,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 31250,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 31789,
      "synthetic": false
@@ -159740,6 +159872,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 31100,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 31300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 29250,
      "synthetic": false
     },
     {
@@ -163860,18 +164004,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 33850,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 33800,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Vedant Computers",
      "price": 35490,
      "synthetic": false
@@ -163904,6 +164036,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 33500,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 33850,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 31990,
      "synthetic": false
     },
     {
@@ -166980,18 +167124,6 @@
     },
     {
      "date": "2026-12-15",
-     "vendor": "PC Studio",
-     "price": 58000,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
-     "vendor": "SCL Gaming",
-     "price": 57950,
-     "synthetic": false
-    },
-    {
-     "date": "2026-12-15",
      "vendor": "Shweta Computers",
      "price": 59292,
      "synthetic": false
@@ -167024,6 +167156,18 @@
      "date": "2026-12-16",
      "vendor": "MDComputers",
      "price": 55300,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "PC Studio",
+     "price": 58000,
+     "synthetic": false
+    },
+    {
+     "date": "2026-12-16",
+     "vendor": "SCL Gaming",
+     "price": 50950,
      "synthetic": false
     },
     {

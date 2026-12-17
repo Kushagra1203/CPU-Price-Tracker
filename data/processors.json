@@ -268,7 +268,7 @@
  {
   "name": "amd ryzen 5 3400g",
   "link": "https://elitehubs.com/products/amd-ryzen-5-3400g-apu-processor",
-  "price": 8845,
+  "price": 8844,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 3400g",
   "brand": "AMD",
@@ -716,7 +716,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://www.theitdepot.com/Processor/intel_core_i7_14700f_2.1ghz_processor",
-  "price": 34950,
+  "price": 31799,
   "vendor": "The IT Depot",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -1822,7 +1822,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-9600x-100-100001405wof?limit=100",
-  "price": 19690,
+  "price": 19050,
   "vendor": "Vedant Computers",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -3460,7 +3460,7 @@
  {
   "name": "intel core i5 14400",
   "link": "https://elitehubs.com/products/intel-core-i5-14400-processor",
-  "price": 19199,
+  "price": 18098,
   "vendor": "Elitehubs",
   "standard_name": "intel core i5 14400",
   "brand": "Intel",
@@ -3502,7 +3502,7 @@
  {
   "name": "intel core i5 14400f",
   "link": "https://elitehubs.com/products/intel-i5-14400f-processor",
-  "price": 15298,
+  "price": 15295,
   "vendor": "Elitehubs",
   "standard_name": "intel core i5 14400f",
   "brand": "Intel",
@@ -4524,7 +4524,7 @@
  {
   "name": "amd ryzen 5 7500f",
   "link": "https://elitehubs.com/products/amd-ryzen-5-7500f-7th-generation-processor-5-ghz-6-cores-12-threads",
-  "price": 15195,
+  "price": 14797,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 7500f",
   "brand": "AMD",
@@ -5714,7 +5714,7 @@
  {
   "name": "amd ryzen 3 3200g",
   "link": "https://computechstore.in/product/amd-ryzen-3-3200g-apu/",
-  "price": 5929,
+  "price": 5898,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 3 3200g",
   "brand": "AMD",
@@ -5742,7 +5742,7 @@
  {
   "name": "amd ryzen 5 3400g",
   "link": "https://computechstore.in/product/amd-ryzen-5-3400g/",
-  "price": 8244,
+  "price": 8198,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 3400g",
   "brand": "AMD",
@@ -5784,7 +5784,7 @@
  {
   "name": "amd ryzen 5 5600",
   "link": "https://computechstore.in/product/amd-ryzen-5-5600-desktop-processor/",
-  "price": 12648,
+  "price": 12644,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 5 5600",
   "brand": "AMD",
@@ -5980,7 +5980,7 @@
  {
   "name": "amd ryzen 7 7700x",
   "link": "https://computechstore.in/product/amd-ryzen-7-7700x/",
-  "price": 25123,
+  "price": 25098,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 7700x",
   "brand": "AMD",
@@ -6064,7 +6064,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://computechstore.in/product/amd-ryzen-7-9800x3d-100-100001084wof/",
-  "price": 45344,
+  "price": 45298,
   "vendor": "Computech Store",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -6568,7 +6568,7 @@
  {
   "name": "intel core i3 14100f",
   "link": "https://computechstore.in/product/intel-core-i3-14100f-core-i3-14th-raptor/",
-  "price": 10174,
+  "price": 10148,
   "vendor": "Computech Store",
   "standard_name": "intel core i3 14100f",
   "brand": "Intel",
@@ -6582,7 +6582,7 @@
  {
   "name": "intel core i3 14100",
   "link": "https://computechstore.in/product/intel-core-i3-14100-4-7-ghz/",
-  "price": 13488,
+  "price": 13479,
   "vendor": "Computech Store",
   "standard_name": "intel core i3 14100",
   "brand": "Intel",
@@ -6624,7 +6624,7 @@
  {
   "name": "intel core i5 12400f",
   "link": "https://computechstore.in/product/intel-core-i5-12400f-processor/",
-  "price": 13488,
+  "price": 13484,
   "vendor": "Computech Store",
   "standard_name": "intel core i5 12400f",
   "brand": "Intel",
@@ -6638,7 +6638,7 @@
  {
   "name": "intel core i5 12400",
   "link": "https://computechstore.in/product/intel-core-i5-12400-processor/",
-  "price": 16088,
+  "price": 16084,
   "vendor": "Computech Store",
   "standard_name": "intel core i5 12400",
   "brand": "Intel",
@@ -6708,7 +6708,7 @@
  {
   "name": "intel core i5 14400",
   "link": "https://computechstore.in/product/intel-core-i5-14400/",
-  "price": 17484,
+  "price": 17480,
   "vendor": "Computech Store",
   "standard_name": "intel core i5 14400",
   "brand": "Intel",
@@ -6764,7 +6764,7 @@
  {
   "name": "intel core i7 14700f",
   "link": "https://computechstore.in/product/intel-core-i7-14700f/",
-  "price": 31389,
+  "price": 31299,
   "vendor": "Computech Store",
   "standard_name": "intel core i7 14700f",
   "brand": "Intel",
@@ -6792,7 +6792,7 @@
  {
   "name": "intel core i7 14700k",
   "link": "https://computechstore.in/product/intel-core-i7-14700k/",
-  "price": 41988,
+  "price": 41984,
   "vendor": "Computech Store",
   "standard_name": "intel core i7 14700k",
   "brand": "Intel",
@@ -6918,7 +6918,7 @@
  {
   "name": "intel core i9 14900k",
   "link": "https://computechstore.in/product/intel-core-i9-14900k-desktop-processor/",
-  "price": 44998,
+  "price": 44499,
   "vendor": "Computech Store",
   "standard_name": "intel core i9 14900k",
   "brand": "Intel",
@@ -6960,7 +6960,7 @@
  {
   "name": "intel core ultra 5 225",
   "link": "https://computechstore.in/product/intel-core-ultra-5-225/",
-  "price": 18188,
+  "price": 18185,
   "vendor": "Computech Store",
   "standard_name": "intel core ultra 5 225",
   "brand": "Intel",
@@ -6988,7 +6988,7 @@
  {
   "name": "intel core ultra 5 245kf",
   "link": "https://computechstore.in/product/intel-core-ultra-5-245kf/",
-  "price": 20119,
+  "price": 20088,
   "vendor": "Computech Store",
   "standard_name": "intel core ultra 5 245kf",
   "brand": "Intel",
@@ -9312,7 +9312,7 @@
  {
   "name": "intel core i3 12100",
   "link": "https://mdcomputers.in/product/intel-i3-12100-bx8071512100-desktop-processor",
-  "price": 13500,
+  "price": 13375,
   "vendor": "MDComputers",
   "standard_name": "intel core i3 12100",
   "brand": "Intel",
@@ -10096,7 +10096,7 @@
  {
   "name": "intel core i5 14500",
   "link": "https://computechstore.in/product/intel-core-i5-14500/",
-  "price": 22988,
+  "price": 22974,
   "vendor": "Computech Store",
   "standard_name": "intel core i5 14500",
   "brand": "Intel",
@@ -10246,5 +10246,47 @@
   "threads": 8,
   "base_clock_ghz": 3.7,
   "tdp_watt": 65
+ },
+ {
+  "name": "intel core i7 12700kf",
+  "link": "https://elitehubs.com/products/intel-core-i7-12700kf-3-6-ghz-12-core-lga-1700-gen-alder-lake-processor-bx8071512700kf",
+  "price": 30998,
+  "vendor": "Elitehubs",
+  "standard_name": "intel core i7 12700kf",
+  "brand": "Intel",
+  "generation": "Intel 12th Generation",
+  "series": "Intel Core i7",
+  "cores": 12,
+  "threads": 20,
+  "base_clock_ghz": 3.6,
+  "tdp_watt": 125
+ },
+ {
+  "name": "intel core i5 13400f",
+  "link": "https://elitehubs.com/products/intel-core-i5-13400f-13th-gen-desktop-processor",
+  "price": 16798,
+  "vendor": "Elitehubs",
+  "standard_name": "intel core i5 13400f",
+  "brand": "Intel",
+  "generation": "Intel 13th Generation",
+  "series": "Intel Core i5",
+  "cores": 10,
+  "threads": 16,
+  "base_clock_ghz": 2.5,
+  "tdp_watt": 65
+ },
+ {
+  "name": "amd ryzen threadripper 7980x",
+  "link": "https://elitehubs.com/products/amd-ryzen-threadripper-7980x-open-box-gen5-oem-processor-5-1ghz-64-cores-128-threads",
+  "price": 508995,
+  "vendor": "Elitehubs",
+  "standard_name": "amd ryzen threadripper 7980x",
+  "brand": "AMD",
+  "generation": "AMD Threadripper 7000",
+  "series": "Threadripper",
+  "cores": 64,
+  "threads": 128,
+  "base_clock_ghz": 3.2,
+  "tdp_watt": 350
  }
 ]

@@ -198,7 +198,7 @@
  {
   "name": "amd ryzen 5 5600gt",
   "link": "https://elitehubs.com/products/amd-ryzen-5-5600gt-processor-with-radeon-graphics",
-  "price": 20895,
+  "price": 20798,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 5600gt",
   "brand": "AMD",
@@ -212,7 +212,7 @@
  {
   "name": "amd ryzen 5 5600x",
   "link": "https://elitehubs.com/products/amd-ryzen-5-5600x-processor",
-  "price": 14343,
+  "price": 14340,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 5600x",
   "brand": "AMD",
@@ -2774,7 +2774,7 @@
  {
   "name": "intel core i5 14400",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i5-14400-2-5ghz-oem-processor",
-  "price": 16950,
+  "price": 15933,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i5 14400",
   "brand": "Intel",
@@ -3418,7 +3418,7 @@
  {
   "name": "amd ryzen 5 7600x",
   "link": "https://elitehubs.com/products/amd-ryzen-5-7600x-processor",
-  "price": 16898,
+  "price": 16598,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 5 7600x",
   "brand": "AMD",
@@ -3516,7 +3516,7 @@
  {
   "name": "intel core i5 12400f",
   "link": "https://elitehubs.com/products/intel-core-i5-12400f-desktop-processor",
-  "price": 13798,
+  "price": 13698,
   "vendor": "Elitehubs",
   "standard_name": "intel core i5 12400f",
   "brand": "Intel",
@@ -3572,7 +3572,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://elitehubs.com/products/amd-ryzen-7-9800x3d-9th-generation-processor-4-7ghz-8-cores-16-threads",
-  "price": 47478,
+  "price": 46998,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -3712,7 +3712,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://elitehubs.com/products/amd-ryzen-9-9900x-5th-generation-processor-4-4-ghz-12-cores-24-threads",
-  "price": 38497,
+  "price": 37998,
   "vendor": "Elitehubs",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -4020,7 +4020,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://www.pcstudio.in/product/amd-ryzen-5-9600x-desktop-processor/",
-  "price": 19000,
+  "price": 18900,
   "vendor": "PC Studio",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -5672,7 +5672,7 @@
  {
   "name": "intel core i7 14700",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i7-14700-lga1700-desktop-oem-processor",
-  "price": 36075,
+  "price": 32590,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i7 14700",
   "brand": "Intel",
@@ -8248,7 +8248,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://sclgaming.in/product/amd-ryzen-7-9700x-oem-processor-with-radeon-graphics-8-cores-16-threads/",
-  "price": 24990,
+  "price": 23990,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -8318,7 +8318,7 @@
  {
   "name": "intel core ultra 7 270k",
   "link": "https://sclgaming.in/product/intel-core-ultra-7-270k-plus-desktop-processor-bx80768270k/",
-  "price": 31990,
+  "price": 32990,
   "vendor": "SCL Gaming",
   "standard_name": "intel core ultra 7 270k",
   "brand": "Intel",
@@ -8612,7 +8612,7 @@
  {
   "name": "intel core ultra 9 285k",
   "link": "https://sclgaming.in/product/intel-core-ultra-9-285k-desktop-processor/",
-  "price": 50950,
+  "price": 57950,
   "vendor": "SCL Gaming",
   "standard_name": "intel core ultra 9 285k",
   "brand": "Intel",
@@ -8682,7 +8682,7 @@
  {
   "name": "amd ryzen 7 9700x",
   "link": "https://sclgaming.in/product/amd-ryzen-7-9700x-desktop-processor-100-100001404wof/",
-  "price": 26950,
+  "price": 26899,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 7 9700x",
   "brand": "AMD",
@@ -8696,7 +8696,7 @@
  {
   "name": "amd ryzen 5 9600x",
   "link": "https://sclgaming.in/product/amd-ryzen-5-9600x-desktop-processor-100-100001405wof/",
-  "price": 18950,
+  "price": 18850,
   "vendor": "SCL Gaming",
   "standard_name": "amd ryzen 5 9600x",
   "brand": "AMD",
@@ -9368,7 +9368,7 @@
  {
   "name": "intel core i5 12400f",
   "link": "https://mdcomputers.in/product/intel-i5-12400f-bx8071512400f-desktop-processor",
-  "price": 13800,
+  "price": 13700,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 12400f",
   "brand": "Intel",
@@ -9382,7 +9382,7 @@
  {
   "name": "intel core i5 10400",
   "link": "https://mdcomputers.in/product/intel-i5-10400-bx8070110400-desktop-processor",
-  "price": 14700,
+  "price": 14900,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 10400",
   "brand": "Intel",
@@ -9438,7 +9438,7 @@
  {
   "name": "intel core i5 13400f",
   "link": "https://mdcomputers.in/product/intel-i5-13400f-bx8071513400f-desktop-processor",
-  "price": 16800,
+  "price": 16200,
   "vendor": "MDComputers",
   "standard_name": "intel core i5 13400f",
   "brand": "Intel",
@@ -9522,7 +9522,7 @@
  {
   "name": "amd ryzen 5 5600gt",
   "link": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
-  "price": 20900,
+  "price": 20800,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 5 5600gt",
   "brand": "AMD",
@@ -9802,7 +9802,7 @@
  {
   "name": "intel core i7 12700k",
   "link": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
-  "price": 32700,
+  "price": 32000,
   "vendor": "MDComputers",
   "standard_name": "intel core i7 12700k",
   "brand": "Intel",
@@ -9830,7 +9830,7 @@
  {
   "name": "amd ryzen 9 9900x",
   "link": "https://mdcomputers.in/product/amd-ryzen-9-9900x-100-100000662wof-desktop-processor",
-  "price": 38499,
+  "price": 38000,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 9 9900x",
   "brand": "AMD",
@@ -9914,7 +9914,7 @@
  {
   "name": "amd ryzen 7 9800x3d",
   "link": "https://mdcomputers.in/product/amd-ryzen-7-9800x3d-100-1000001084wof-desktop-processor",
-  "price": 47480,
+  "price": 47000,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 7 9800x3d",
   "brand": "AMD",
@@ -10054,7 +10054,7 @@
  {
   "name": "amd ryzen 5 7600x",
   "link": "https://mdcomputers.in/product/amd-ryzen-5-7600x-100-100000593wof-desktop-processor",
-  "price": 16900,
+  "price": 16600,
   "vendor": "MDComputers",
   "standard_name": "amd ryzen 5 7600x",
   "brand": "AMD",
@@ -10208,7 +10208,7 @@
  {
   "name": "intel core i5 14400f",
   "link": "https://vishalperipherals.com/collections/processors/products/intel-core-i5-14400f-oem-processor",
-  "price": 13422,
+  "price": 13268,
   "vendor": "Vishal Peripherals",
   "standard_name": "intel core i5 14400f",
   "brand": "Intel",
@@ -10264,7 +10264,7 @@
  {
   "name": "intel core i5 13400f",
   "link": "https://elitehubs.com/products/intel-core-i5-13400f-13th-gen-desktop-processor",
-  "price": 16798,
+  "price": 16198,
   "vendor": "Elitehubs",
   "standard_name": "intel core i5 13400f",
   "brand": "Intel",
@@ -10288,5 +10288,61 @@
   "threads": 128,
   "base_clock_ghz": 3.2,
   "tdp_watt": 350
+ },
+ {
+  "name": "intel core ultra 9 285k",
+  "link": "https://www.pcstudio.in/product/intel-core-ultra-9-285k-lga1851-desktop-processor-5-7-ghz-24-cores-24-threads/",
+  "price": 58000,
+  "vendor": "PC Studio",
+  "standard_name": "intel core ultra 9 285k",
+  "brand": "Intel",
+  "generation": "Intel Ultra Generation",
+  "series": "Intel Core Ultra 9",
+  "cores": 24,
+  "threads": 32,
+  "base_clock_ghz": 3.5,
+  "tdp_watt": 125
+ },
+ {
+  "name": "amd ryzen 9 5950x",
+  "link": "https://www.pcstudio.in/product/amd-ryzen-9-5950x-oem-processor/",
+  "price": 41900,
+  "vendor": "PC Studio",
+  "standard_name": "amd ryzen 9 5950x",
+  "brand": "AMD",
+  "generation": "AMD 5th Generation",
+  "series": "Ryzen 9",
+  "cores": 16,
+  "threads": 32,
+  "base_clock_ghz": 3.4,
+  "tdp_watt": 105
+ },
+ {
+  "name": "amd ryzen 9 5950x",
+  "link": "https://sclgaming.in/product/amd-ryzen-9-5950x-processor/",
+  "price": 41850,
+  "vendor": "SCL Gaming",
+  "standard_name": "amd ryzen 9 5950x",
+  "brand": "AMD",
+  "generation": "AMD 5th Generation",
+  "series": "Ryzen 9",
+  "cores": 16,
+  "threads": 32,
+  "base_clock_ghz": 3.4,
+  "tdp_watt": 105
+ },
+ {
+  "name": "intel core i5 13400",
+  "link": "https://elitehubs.com/products/intel-core-i5-13400-13th-gen-desktop-processor",
+  "price": 19698,
+  "vendor": "Elitehubs",
+  "standard_name": "intel core i5 13400",
+  "brand": "Intel",
+  "generation": "Intel 13th Generation",
+  "series": "Intel Core i5",
+  "cores": 10,
+  "threads": 16,
+  "base_clock_ghz": 2.5,
+  "tdp_watt": 65
  }
 ]
